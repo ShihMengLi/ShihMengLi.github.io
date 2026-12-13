@@ -1,0 +1,6 @@
+<div class="paper-links">
+  {% if paper.project %}<a href="{{ paper.project }}">Project<span aria-hidden="true"> ↗</span></a>{% endif %}
+  <a href="{{ paper.paper }}">Paper<span aria-hidden="true"> ↗</span></a>
+  {% if paper.code %}<a href="{{ paper.code }}">Code<span aria-hidden="true"> ↗</span></a>{% endif %}
+  {% if paper.colab %}<a href="{{ paper.colab }}">Colab<span aria-hidden="true"> ↗</span></a>{% endif %}
+</div>

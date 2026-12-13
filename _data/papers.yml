@@ -1,0 +1,105 @@
+# Entries with a demo also appear on the homepage, in this order.
+- title: "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos"
+  authors: "**Meng-Li Shih**, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless"
+  venue: arXiv
+  year: 2026
+  paper: https://arxiv.org/abs/2612.16424
+  project: https://casual-exo2ego.github.io/
+  code: https://github.com/ShihMengLi/casual_exo2ego/
+  image: /assets/demos/parkour.jpg
+  demo:
+    title: Casual Exo2Ego
+    summary: We reconstruct the scene and the athlete's motion to show a parkour jump from their perspective, even when the camera moves.
+    clip: parkour
+    width: 1178
+    height: 420
+    left: Third-person input
+    right: Generated first-person view
+
+- title: "FFVO: A Feedforward Pose Decoder for Long-Horizon Visual Odometry"
+  authors: "**Meng-Li Shih**, Shih-Yang Su, Yuliang Zou, Hao Xiang, Haidong Zhu, Vincent Casser, Brian Curless, Dmitry Kalenichenko, Mingxing Tan, Dragomir Anguelov"
+  venue: 3DV
+  year: 2027
+  paper: https://arxiv.org/abs/2609.13733
+  image: /images/ffvo.jpg
+
+- title: Prior-Enhanced Gaussian Splatting for Dynamic Scene Reconstruction from Casual Video
+  authors: "**Meng-Li Shih**, Ying-Huan Chen, Yu-Lun (Alex) Liu, Brian Curless"
+  venue: SIGGRAPH Asia
+  year: 2025
+  paper: https://arxiv.org/abs/2512.11356
+  project: https://priorenhancedgaussian.github.io/
+  image: /images/priorenhancegaussian.png
+  demo:
+    title: Dynamic Scene Reconstruction
+    summary: We track motion in a single video and use dynamic Gaussian splatting to render the flamingos from a new angle.
+    clip: flamingos
+    width: 1200
+    height: 340
+    left: Input video
+    right: Novel view
+
+- title: Modeling Ambient Scene Dynamics for Free-view Synthesis
+  authors: "**Meng-Li Shih**, Jia-Bin Huang, Changil Kim, Rajvi Shah, Johannes Kopf, Chen Gao"
+  venue: SIGGRAPH
+  year: 2024
+  paper: https://arxiv.org/abs/2406.09395
+  project: https://ambientgaussian.github.io/
+  image: /images/ambient_gaussian.png
+  demo:
+    title: Ambient Gaussian
+    summary: From a single video, we reconstruct a forest in motion. You can move through a frozen moment or watch the leaves sway from a fixed viewpoint.
+    clip: ambient-forest
+    width: 1072
+    height: 400
+    left: Frozen time
+    right: Fixed viewpoint
+
+- title: "ExtraNeRF: Visibility-Aware View Extrapolation of Neural Radiance Fields with Diffusion Models"
+  authors: "**Meng-Li Shih**, Wei-Chiu Ma, Lorenzo Boyice, Aleksander Holynski, Forrester Cole, Brian Curless, Janne Kontkanen"
+  venue: CVPR
+  year: 2024
+  paper: https://arxiv.org/abs/2406.06133
+  project: https://shihmengli.github.io/extranerf-website/
+  image: /images/extra_nerf.png
+
+- title: 3D Photography Using Context-Aware Layered Depth Inpainting
+  authors: "**Meng-Li Shih**, Shih-Yang Su, Johannes Kopf, Jia-Bin Huang"
+  venue: CVPR
+  year: 2020
+  paper: https://arxiv.org/abs/2004.04727
+  project: https://shihmengli.github.io/3D-Photo-Inpainting/
+  code: https://github.com/vt-vl-lab/3d-photo-inpainting/
+  colab: https://colab.research.google.com/drive/1706ToQrkIZshRSJSHvZ1RuCiM__YX3Bz
+  image: /images/3D-Photo-Inpainting.png
+  demo:
+    title: 3D Photography
+    summary: We turn a single photo into layers of color and depth, filling in hidden regions so you can peek past the gate as the camera moves.
+    clip: courtyard
+    still: courtyard-still.jpg
+    width: 640
+    height: 360
+    left: Fixed view
+    right: Moving viewpoint
+
+- title: Self-Supervised Learning of Depth and Camera Motion from 360° Videos
+  authors: "Fu-En Wang, Hou-Ning Hu, Hsien-Tzu Cheng, Juan-Ting Lin, Shang-Ta Yang, **Meng-Li Shih**, Hung-Kuo Chu, Min Sun"
+  venue: ACCV
+  year: 2018
+  paper: https://arxiv.org/abs/1811.05304
+  image: /images/self360depth.jpg
+
+- title: "DLWV2: A Deep Learning-Based Wearable Vision-System with Vibrotactile-Feedback for Visually Impaired People to Reach Objects"
+  authors: "**Meng-Li Shih**, Yi-Chun Chen, Chia-Yu Tung, Cheng Sun, Ching-Ju Cheng, Liwei Chan, Srenivas Varadarajan, Min Sun"
+  venue: IROS
+  year: 2018
+  paper: https://doi.org/10.1109/IROS.2018.8593711
+  image: /images/dlwv2.png
+
+- title: Tactics of Adversarial Attack on Deep Reinforcement Learning Agents
+  authors: "Yen-Chen Lin, Zhang-Wei Hong, Yuan-Hong Liao, **Meng-Li Shih**, Ming-Yu Liu, Min Sun"
+  venue: IJCAI
+  year: 2017
+  paper: https://www.ijcai.org/proceedings/2017/0525.pdf
+  project: https://yenchenlin.me/adversarial_attack_RL/
+  image: /images/adversarial_attack_RL.gif

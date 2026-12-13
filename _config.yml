@@ -6,11 +6,11 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-locale                   : "Taiwan"
-title                    : ""
+locale                   : "en-US"
+title                    : "Meng-Li Shih"
 title_separator          : "-"
 name                     : &name "Meng-Li Shih"
-description              : &description "personal description"
+description              : &description "Meng-Li Shih studies 3D and 4D vision, neural rendering, and video generation at the University of Washington."
 url                      : https://ShihMengLi.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ShihMengLi/ShihMengLi.github.io"
@@ -80,9 +80,9 @@ analytics:
 
 # Site Author
 author:
-  name             : "About me"
-  avatar           : "https://ShihMengLi.github.io/images/selfie.jpeg"
-  bio              : "Neural Rendering/ 3D Vision/ AR/VR application"
+  name             : "Meng-Li Shih"
+  avatar           : "selfie.jpeg"
+  bio              : "3D/4D Vision · Neural Rendering · Generative AI"
   location         : "Seattle, Washington"
   employer         :
   pubmed           : 
