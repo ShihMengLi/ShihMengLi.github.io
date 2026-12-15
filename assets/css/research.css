@@ -210,7 +210,7 @@ footer a { color: inherit; }
   footer { gap: .85rem; }
 }
 @media (max-width: 480px) {
-  nav { gap: clamp(.3rem, 12vw - 1.5rem, .9rem); }
+  nav { gap: clamp(.3rem, 14vw - 2.3rem, .9rem); }
   .home { font-size: 0; gap: 0; }
   h1 { font-size: 2.15rem; }
   .intro { grid-template-columns: 1fr 24%; column-gap: 3%; }
